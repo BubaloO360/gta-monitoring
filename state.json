@@ -1,7 +1,7 @@
 {
   "last_score": 90.0,
   "last_leader": "victory-nvidia",
-  "last_pin_key": "2026-11-30T00:16:03Z|**Test GTA VI's PC builds with us!** \ud83e\uddea\nThe **PortWatch Lab** is open: run a build on your PC, send a quick report, and the Lab turns everyone's results into one fair score.\n\nEvery test helps everyone in the long run. The more PCs we hear from, the more accurate the scores get, and the easier it is for anyone to see which build will actually run on their hardware.\n\nThe one rule: 1440p upscaled to 4K, no frame generation. Join our Fluxer first to log in: https://fluxer.gg/OnlxqoHf",
+  "last_pin_key": "2026-11-30T17:45:01Z|**The progress bar has changed, for good.** \ud83d\udcca\nUntil now I scored builds by hand, from READMEs and what teams told me. That's how it got to 91%, and a lot of you said that was too high. You were right.\nNow the bar is **your tests in the Lab**: same rules for every build (1440p upscaled to 4K, no frame gen), RT on and off scored apart.\nThe number is lower because it's real. This is the bar from now on, and it only moves when your tests do. \ud83e\uddea",
   "last_scoring_sha": "581b718dd3bdfe1d",
   "last_mismatch_key": "Nota: site **91.3%** vs script **90%**\nL\u00edder: site **belobug** vs script **victory-nvidia**",
   "notified_90": true,
