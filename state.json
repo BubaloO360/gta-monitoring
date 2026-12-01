@@ -1,7 +1,7 @@
 {
   "last_score": 90.0,
   "last_leader": "victory-nvidia",
-  "last_pin_key": "2026-12-01T12:59:08Z|VIctory-xmem looking very promising, beating almost every known build but only on linux, we need more testers trying it out to find out for sure.\n\nAnother open source W?",
+  "last_pin_key": "2026-12-01T15:00:45Z|ReVIctory and Mandy are projects that seem to have promising results so far but need more testing to confirm.",
   "last_scoring_sha": "581b718dd3bdfe1d",
   "last_mismatch_key": "Nota: site **91.3%** vs script **90%**\nL\u00edder: site **belobug** vs script **victory-nvidia**",
   "notified_90": true,
